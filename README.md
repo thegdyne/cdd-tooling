@@ -1,5 +1,7 @@
 # CDD Tooling
 
+> **Archived.** Superseded by a lighter tiered approach.
+
 Reference implementation of [Contract-Driven Development](https://github.com/thegdyne/cdd) tooling.
 
 Implements **CDD Spec 1.1.5**
